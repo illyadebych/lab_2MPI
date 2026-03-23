@@ -1,0 +1,17 @@
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+.controls {
+    margin-bottom: 20px;
+}
+
+svg {
+    border: 1px solid black;
+}
+
+#results {
+    margin-top: 15px;
+    font-size: 18px;
+}
